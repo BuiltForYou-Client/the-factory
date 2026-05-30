@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Factory - Premium bakery, cakes, fast food & shakes in Jaipur. Rated 4.2/5 with 1249+ reviews. Order online or dine-in today!">
+    <meta name="keywords" content="bakery Jaipur, cakes Jaipur, fast food Jaipur, The Factory bakery, pizza burgers shakes Jaipur">
+    <meta name="author" content="The Factory">
+    <title>The Factory | Premium Bakery & Fast Food in Jaipur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-icon">
+                <i class="fas fa-bread-slice"></i>
+            </div>
+            <div class="preloader-text">The Factory</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-industry"></i></span>
+                <span class="logo-text">The Factory</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#specialities" class="nav-link">Specialities</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#reservation" class="nav-link">Reserve</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#order" class="btn btn-primary nav-btn">Order Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="container hero-content">
+            <div class="hero-badge" data-scroll-reveal>
+                <i class="fas fa-award"></i>
+                <span>Jaipur's Favourite Bakery</span>
+            </div>
+            <h1 class="hero-title" data-scroll-reveal>
+                Freshly Baked<br>
+                <span class="gradient-text">Happiness</span> Every Day
+            </h1>
+            <p class="hero-subtitle" data-scroll-reveal>
+                Cakes, Fast Food, Shakes & Delicious Treats Loved By Thousands Across Jaipur.
+            </p>
+            <div class="hero-stats" data-scroll-reveal>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-star"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-count="4.2">0</span>
+                        <span class="stat-label">Rating</span>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-comment-dots"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-count="1249">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Reviews</span>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-city">Jaipur</span>
+                        <span class="stat-label">Rajasthan</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-buttons" data-scroll-reveal>
+                <a href="#order" class="btn btn-primary btn-lg">
+                    <i class="fas fa-shopping-bag"></i>
+                    Order Online
+                </a>
+                <a href="#reservation" class="btn btn-outline btn-lg">
+                    <i class="fas fa-calendar-check"></i>
+                    Reserve a Table
+                </a>
+                <a href="#menu" class="btn btn-ghost btn-lg">
+                    <i class="fas fa-utensils"></i>
+                    View Menu
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#specialities" class="scroll-indicator">
+                <span class="scroll-text">Scroll Down</span>
+                <span class="scroll-line"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Specialities -->
+    <section class="specialities" id="specialities">
+        <div class="container">
+            <div class="section-header" data-scroll-reveal>
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Our Specialities</h2>
+                <p class="section-desc">Crafted with love, baked with perfection</p>
+            </div>
+            <div class="specialities-grid">
+                <div class="speciality-card" data-scroll-reveal>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Cakes and Pastries" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-price">From ₹199</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">🍰</div>
+                        <h3 class="card-title">Cakes & Pastries</h3>
+                        <p class="card-desc">Handcrafted celebration cakes and divine pastries for every occasion.</p>
+                        <a href="#menu" class="card-link">
+                            View Collection <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="speciality-card" data-scroll-reveal>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop" alt="Pizza" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-price">From ₹149</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">🍕</div>
+                        <h3 class="card-title">Pizza</h3>
+                        <p class="card-desc">Wood-fired, loaded with premium cheese and fresh toppings.</p>
+                        <a href="#menu" class="card-link">
+                            Order Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="speciality-card" data-scroll-reveal>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop" alt="Burgers" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-price">From ₹99</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">🍔</div>
+                        <h3 class="card-title">Burgers</h3>
+                        <p class="card-desc">Juicy, perfectly grilled burgers with secret sauce.</p>
+                        <a href="#menu" class="card-link">
+                            Order Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="speciality-card" data-scroll-reveal>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400&h=300&fit=crop" alt="Grill Sandwiches" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-price">From ₹89</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">🥪</div>
+                        <h3 class="card-title">Grill Sandwiches</h3>
+                        <p class="card-desc">Crispy grilled sandwiches with premium fillings.</p>
+                        <a href="#menu" class="card-link">
+                            Order Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="speciality-card" data-scroll-reveal>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&h=300&fit=crop" alt="Shakes" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-price">From ₹79</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">🥤</div>
+                        <h3 class="card-title">Shakes</h3>
+                        <p class="card-desc">Thick, creamy shakes in exotic flavours to refresh your day.</p>
+                        <a href="#menu" class="card-link">
+                            Order Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="speciality-card" data-scroll-reveal>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?w=400&h=300&fit=crop" alt="Garlic Bread" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-price">From ₹69</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">🥖</div>
+                        <h3 class="card-title">Garlic Bread</h3>
+                        <p class="card-desc">Perfectly toasted garlic bread with melted butter and herbs.</p>
+                        <a href="#menu" class="card-link">
+                            Order Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Customers Love Us -->
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <div class="section-header" data-scroll-reveal>
+                <span class="section-tag">Why Choose Us</span>
+                <h2 class="section-title">Why Customers Love Us</h2>
+                <p class="section-desc">Experience the taste that keeps Jaipur coming back for more</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-scroll-reveal>
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="feature-title">1,249+ Reviews</h3>
+                    <p class="feature-desc">Trusted by thousands of happy customers across Jaipur.</p>
+                </div>
+                <div class="feature-card" data-scroll-reveal>
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3 class="feature-title">Affordable Pricing</h3>
+                    <p class="feature-desc">Premium quality at prices that won't break the bank. ₹1–200/person.</p>
+                </div>
+                <div class="feature-card" data-scroll-reveal>
+                    <div class="feature-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <h3 class="feature-title">Fresh Daily Baking</h3>
+                    <p class="feature-desc">Everything baked fresh every morning for the best taste.</p>
+                </div>
+                <div class="feature-card" data-scroll-reveal>
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">Family-Friendly</h3>
+                    <p class="feature-desc">A welcoming space perfect for family outings and celebrations.</p>
+                </div>
+                <div class="feature-card" data-scroll-reveal>
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="feature-title">Quick Service</h3>
+                    <p class="feature-desc">Fast preparation and prompt service every single time.</p>
+                </div>
+                <div class="feature-card" data-scroll-reveal>
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="feature-title">Hygienic Food</h3>
+                    <p class="feature-desc">Clean, hygienic preparation standards you can trust.</p>
+                </div>
+                <div class="feature-card" data-scroll-reveal>
+                    <div class="feature-icon">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <h3 class="feature-title">Dine-In & Delivery</h3>
+                    <p class="feature-desc">Enjoy in our cozy space or get it delivered to your doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header" data-scroll-reveal>
+                <span class="section-tag">Our Menu</span>
+                <h2 class="section-title">Explore Our Menu</h2>
+                <p class="section-desc">Something delicious for everyone</p>
+            </div>
+            <div class="menu-tabs" data-scroll-reveal>
+                <button class="menu-tab active" data-category="all">All</button>
+                <button class="menu-tab" data-category="cakes">Cakes</button>
+                <button class="menu-tab" data-category="pastries">Pastries</button>
+                <button class="menu-tab" data-category="pizza">Pizza</button>
+                <button class="menu-tab" data-category="burger">Burgers</button>
+                <button class="menu-tab" data-category="sandwich">Sandwiches</button>
+                <button class="menu-tab" data-category="bread">Garlic Bread</button>
+                <button class="menu-tab" data-category="shakes">Shakes</button>
+                <button class="menu-tab" data-category="beverages">Beverages</button>
+                <button class="menu-tab" data-category="fastfood">Fast Food</button>
+            </div>
+            <div class="menu-grid" id="menu-grid">
+                <!-- Cakes -->
+                <div class="menu-item" data-category="cakes">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&h=200&fit=crop" alt="Chocolate Truffle Cake" loading="lazy">
+                        <span class="menu-badge">Bestseller</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Chocolate Truffle Cake</h3>
+                        <p class="menu-item-desc">Rich, indulgent chocolate layers with premium truffle ganache.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹449</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="cakes">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=300&h=200&fit=crop" alt="Black Forest Cake" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Black Forest Cake</h3>
+                        <p class="menu-item-desc">Classic layers of chocolate sponge with cherry and cream.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹399</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="cakes">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=300&h=200&fit=crop" alt="Red Velvet Cake" loading="lazy">
+                        <span class="menu-badge">Popular</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Red Velvet Cake</h3>
+                        <p class="menu-item-desc">Velvety smooth cake with cream cheese frosting.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹499</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="cakes">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?w=300&h=200&fit=crop" alt="Pineapple Cake" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Pineapple Cake</h3>
+                        <p class="menu-item-desc">Light, fruity sponge with pineapple chunks and whipped cream.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹349</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pastries -->
+                <div class="menu-item" data-category="pastries">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=300&h=200&fit=crop" alt="Butter Croissant" loading="lazy">
+                        <span class="menu-badge">Fresh</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Butter Croissant</h3>
+                        <p class="menu-item-desc">Flaky, golden layers of pure buttery perfection.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹79</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pastries">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=300&h=200&fit=crop" alt="Chocolate Pastry" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Chocolate Pastry</h3>
+                        <p class="menu-item-desc">Decadent chocolate pastry with rich ganache topping.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹59</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pastries">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1612203985729-70726954388c?w=300&h=200&fit=crop" alt="Fruit Pastry" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Fruit Pastry</h3>
+                        <p class="menu-item-desc">Light cream pastry loaded with seasonal fresh fruits.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹69</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza -->
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300&h=200&fit=crop" alt="Margherita Pizza" loading="lazy">
+                        <span class="menu-badge">Bestseller</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Margherita Pizza</h3>
+                        <p class="menu-item-desc">Classic pizza with fresh mozzarella, tomato sauce and basil.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹199</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=300&h=200&fit=crop" alt="Paneer Tikka Pizza" loading="lazy">
+                        <span class="menu-badge">Veg Special</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Paneer Tikka Pizza</h3>
+                        <p class="menu-item-desc">Spiced paneer cubes with peppers, onions and cheese.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹249</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=300&h=200&fit=crop" alt="Farm Fresh Pizza" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Farm Fresh Pizza</h3>
+                        <p class="menu-item-desc">Loaded with garden-fresh vegetables and extra cheese.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹229</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burgers -->
+                <div class="menu-item" data-category="burger">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300&h=200&fit=crop" alt="Classic Veg Burger" loading="lazy">
+                        <span class="menu-badge">Popular</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Classic Veg Burger</h3>
+                        <p class="menu-item-desc">Crispy patty with fresh lettuce, tomato and special sauce.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹129</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="burger">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=300&h=200&fit=crop" alt="Cheese Burger" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Cheese Burger</h3>
+                        <p class="menu-item-desc">Double patty burger with melted cheese and tangy sauce.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹159</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="burger">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=300&h=200&fit=crop" alt="Paneer Burger" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Paneer Burger</h3>
+                        <p class="menu-item-desc">Spiced paneer patty with crunchy vegetables and mayo.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹149</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sandwiches -->
+                <div class="menu-item" data-category="sandwich">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=300&h=200&fit=crop" alt="Grilled Sandwich" loading="lazy">
+                        <span class="menu-badge">Bestseller</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Grilled Sandwich</h3>
+                        <p class="menu-item-desc">Perfectly grilled with cheese, butter and fresh vegetables.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹119</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sandwich">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=300&h=200&fit=crop" alt="Club Sandwich" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Club Sandwich</h3>
+                        <p class="menu-item-desc">Triple-layered sandwich with premium fillings and sauces.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹149</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Garlic Bread -->
+                <div class="menu-item" data-category="bread">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?w=300&h=200&fit=crop" alt="Garlic Bread" loading="lazy">
+                        <span class="menu-badge">Must Try</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Classic Garlic Bread</h3>
+                        <p class="menu-item-desc">Toasted to perfection with garlic butter and herbs.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹89</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="bread">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1573821663912-5699026bf4be?w=300&h=200&fit=crop" alt="Cheese Garlic Bread" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Cheese Garlic Bread</h3>
+                        <p class="menu-item-desc">Loaded with melted mozzarella and garlic butter.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹119</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shakes -->
+                <div class="menu-item" data-category="shakes">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300&h=200&fit=crop" alt="Chocolate Shake" loading="lazy">
+                        <span class="menu-badge">Popular</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Chocolate Shake</h3>
+                        <p class="menu-item-desc">Thick, creamy shake made with premium chocolate and ice cream.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹129</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="shakes">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1585007610445-59dc1e34a9d1?w=300&h=200&fit=crop" alt="Mango Shake" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Mango Shake</h3>
+                        <p class="menu-item-desc">Fresh Alphonso mango shake with creamy vanilla ice cream.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹109</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="shakes">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1553531384-411a247ccd73?w=300&h=200&fit=crop" alt="Oreo Shake" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Oreo Shake</h3>
+                        <p class="menu-item-desc">Crushed Oreo cookies blended with thick vanilla milkshake.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹139</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="menu-item" data-category="beverages">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=300&h=200&fit=crop" alt="Cold Coffee" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Cold Coffee</h3>
+                        <p class="menu-item-desc">Premium cold coffee with ice cream and chocolate drizzle.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹119</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="beverages">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=300&h=200&fit=crop" alt="Fresh Lime Soda" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Fresh Lime Soda</h3>
+                        <p class="menu-item-desc">Refreshing lime soda sweet or salty — your choice.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹49</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fast Food -->
+                <div class="menu-item" data-category="fastfood">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=300&h=200&fit=crop" alt="French Fries" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">French Fries</h3>
+                        <p class="menu-item-desc">Golden, crispy fries with seasoning. Perfect side dish.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹79</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="fastfood">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=300&h=200&fit=crop" alt="Spring Rolls" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Veg Spring Rolls</h3>
+                        <p class="menu-item-desc">Crispy rolls stuffed with spiced vegetables and served with sauce.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">₹99</span>
+                            <button class="menu-item-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header" data-scroll-reveal>
+                <span class="section-tag">Our World</span>
+                <h2 class="section-title">Photo Gallery</h2>
+                <p class="section-desc">A glimpse into the delicious world of The Factory</p>
+            </div>
+            <div class="gallery-grid" data-scroll-reveal>
+                <div class="gallery-item item-1">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&h=400&fit=crop" alt="Premium Cakes" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Cakes</span>
+                    </div>
+                </div>
+                <div class="gallery-item item-2">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=400&fit=crop" alt="Wood Fired Pizza" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Pizza</span>
+                    </div>
+                </div>
+                <div class="gallery-item item-3">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=400&fit=crop" alt="Juicy Burgers" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Burgers</span>
+                    </div>
+                </div>
+                <div class="gallery-item item-4">
+                    <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600&h=400&fit=crop" alt="Grill Sandwiches" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sandwiches</span>
+                    </div>
+                </div>
+                <div class="gallery-item item-5">
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&h=400&fit=crop" alt="Milkshakes" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Shakes</span>
+                    </div>
+                </div>
+                <div class="gallery-item item-6">
+                    <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=600&h=400&fit=crop" alt="Bakery Counter" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Bakery Counter</span>
+                    </div>
+                </div>
+                <div class="gallery-item item-7">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&h=400&fit=crop" alt="Interior Seating" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Interior</span>
+                    </div>
+                </div>
+                <div class="gallery-item item-8">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop" alt="Food Preparation" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Food Prep</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header" data-scroll-reveal>
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-desc">Real reviews from real customers</p>
+            </div>
+            <div class="reviews-slider" data-scroll-reveal>
+                <div class="reviews-track" id="reviews-track">
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="review-text">"Good place for treats and parties with lots of variety in fast food and shakes. The ambiance is really nice and staff is friendly."</p>
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya Sharma" loading="lazy">
+                            </div>
+                            <div class="author-info">
+                                <h4>Priya Sharma</h4>
+                                <span>Regular Customer</span>
+                            </div>
+                        </div>
+                        <div class="review-source">
+                            <i class="fab fa-google"></i> Google Review
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"You get cakes, pizza, burgers and many fast-food options at reasonable prices. My kids love the shakes here. Highly recommended!"</p>
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul Verma" loading="lazy">
+                            </div>
+                            <div class="author-info">
+                                <h4>Rahul Verma</h4>
+                                <span>Food Blogger</span>
+                            </div>
+                        </div>
+                        <div class="review-source">
+                            <i class="fab fa-google"></i> Google Review
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="review-text">"Great experience. Hygienic food, good quality and friendly service. The chocolate cake is absolutely divine! Must visit place in Jaipur."</p>
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Ananya Gupta" loading="lazy">
+                            </div>
+                            <div class="author-info">
+                                <h4>Ananya Gupta</h4>
+                                <span>Frequent Visitor</span>
+                            </div>
+                        </div>
+                        <div class="review-source">
+                            <i class="fab fa-google"></i> Google Review
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"One of the best bakery shops in Jaipur. Fresh products, great taste and excellent service. The garlic bread here is a must-try!"</p>
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Vikram Singh" loading="lazy">
+                            </div>
+                            <div class="author-info">
+                                <h4>Vikram Singh</h4>
+                                <span>Local Guide</span>
+                            </div>
+                        </div>
+                        <div class="review-source">
+                            <i class="fab fa-google"></i> Google Review
+                        </div>
+                    </div>
+                </div>
+                <div class="reviews-nav">
+                    <button class="review-btn prev" id="review-prev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="review-dots" id="review-dots"></div>
+                    <button class="review-btn next" id="review-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="reservation-wrapper">
+                <div class="reservation-info" data-scroll-reveal>
+                    <span class="section-tag">Book Your Table</span>
+                    <h2 class="section-title">Make a Reservation</h2>
+                    <p class="section-desc">Reserve your table for a perfect dining experience at The Factory</p>
+                    <div class="reservation-details">
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Open Daily until 9:30 PM</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+91 99281 00993</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>R-32, Ajmer Road, Narayan Vihar, Jaipur</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="reservation-form" data-scroll-reveal id="reservation-form">
+                    <div class="form-group">
+                        <label for="res-name">Your Name</label>
+                        <input type="text" id="res-name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-phone">Phone Number</label>
+                        <input type="tel" id="res-phone" placeholder="+91 XXXXX XXXXX" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-guests">Number of Guests</label>
+                            <select id="res-guests" required>
+                                <option value="">Select</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6+ People</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-date">Date</label>
+                            <input type="date" id="res-date" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-time">Preferred Time</label>
+                        <select id="res-time" required>
+                            <option value="">Select Time</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="13:00">1:00 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="15:00">3:00 PM</option>
+                            <option value="16:00">4:00 PM</option>
+                            <option value="17:00">5:00 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                            <option value="20:00">8:00 PM</option>
+                            <option value="21:00">9:00 PM</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-requests">Special Requests</label>
+                        <textarea id="res-requests" rows="3" placeholder="Birthday celebration, dietary requirements, etc."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-calendar-check"></i>
+                        Confirm Reservation
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Online Section -->
+    <section class="order" id="order">
+        <div class="container">
+            <div class="section-header" data-scroll-reveal>
+                <span class="section-tag">Order Now</span>
+                <h2 class="section-title">Get It Delivered</h2>
+                <p class="section-desc">Order your favourites from the comfort of your home</p>
+            </div>
+            <div class="order-grid" data-scroll-reveal>
+                <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" class="order-card swiggy">
+                    <div class="order-card-icon">
+                        <img src="https://media.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_120,h_60/logo/Swiggy_logo.svg" alt="Swiggy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <span class="order-card-fallback"><i class="fas fa-motorcycle"></i></span>
+                    </div>
+                    <h3>Order on Swiggy</h3>
+                    <p>Fast delivery to your doorstep</p>
+                    <span class="order-card-btn">Order Now <i class="fas fa-external-link-alt"></i></span>
+                </a>
+                <a href="https://www.zomato.com" target="_blank" rel="noopener noreferrer" class="order-card zomato">
+                    <div class="order-card-icon">
+                        <img src="https://b.zmtcdn.com/data/o2_assets/0b0aef084dd4216bde0900cbcd9e239f1725411061.png" alt="Zomato" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <span class="order-card-fallback"><i class="fas fa-utensils"></i></span>
+                    </div>
+                    <h3>Order on Zomato</h3>
+                    <p>Quick & easy online ordering</p>
+                    <span class="order-card-btn">Order Now <i class="fas fa-external-link-alt"></i></span>
+                </a>
+                <a href="tel:+919928100993" class="order-card direct">
+                    <div class="order-card-icon">
+                        <div class="direct-icon"><i class="fas fa-phone-alt"></i></div>
+                    </div>
+                    <h3>Call to Order</h3>
+                    <p>Direct order via phone call</p>
+                    <span class="order-card-btn">Call Now <i class="fas fa-phone-alt"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-scroll-reveal>
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-desc">We'd love to hear from you</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-scroll-reveal>
+                    <div class="contact-card">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Our Location</h4>
+                                <p>R-32, Ajmer Road, Narayan Vihar,<br>Jaipur, Rajasthan 302021</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <p><a href="tel:+919928100993">+91 99281 00993</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Working Hours</h4>
+                                <p>Open Daily<br>Until 9:30 PM</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Google Rating</h4>
+                                <p>4.2/5 <span class="stars">★★★★☆</span><br>Based on 1,249+ Reviews</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map" data-scroll-reveal>
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3628.1!2d75.78!3d26.89!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDUzJzI0LjAiTiA3NcKwNDYnNDguMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="The Factory Location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,50 C360,100 720,0 1080,50 C1260,75 1380,25 1440,50 L1440,100 L0,100 Z" fill="#1A1A1A"/>
+            </svg>
+        </div>
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#home" class="footer-logo">
+                            <span class="logo-icon"><i class="fas fa-industry"></i></span>
+                            <span class="logo-text">The Factory</span>
+                        </a>
+                        <p class="footer-desc">Jaipur's favourite bakery and fast-food destination. Crafting happiness through delicious food since day one.</p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#specialities">Specialities</a></li>
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#reviews">Reviews</a></li>
+                            <li><a href="#reservation">Reservation</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Our Menu</h4>
+                        <ul>
+                            <li><a href="#menu">Cakes</a></li>
+                            <li><a href="#menu">Pastries</a></li>
+                            <li><a href="#menu">Pizza</a></li>
+                            <li><a href="#menu">Burgers</a></li>
+                            <li><a href="#menu">Sandwiches</a></li>
+                            <li><a href="#menu">Shakes</a></li>
+                            <li><a href="#menu">Fast Food</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>R-32, Ajmer Road, Narayan Vihar, Jaipur</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <a href="tel:+919928100993">+91 99281 00993</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>Open Daily until 9:30 PM</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-star"></i>
+                                <span>4.2/5 ★ (1,249+ Reviews)</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 The Factory. All rights reserved.</p>
+                    <p>Crafted with <i class="fas fa-heart"></i> in Jaipur, Rajasthan</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/919928100993" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
